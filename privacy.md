@@ -1,4 +1,8 @@
+------
+title: Badelny Privacy Policy
+permalink: /privacy/
 ---
+
 
 title: Badelny Privacy Policy
 permalink: /privacy/
